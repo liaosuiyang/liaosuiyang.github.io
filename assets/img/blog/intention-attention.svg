@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" font-family="Avenir, Helvetica, Arial, sans-serif" role="img" aria-label="Attention is spread over the whole field; intention is the same energy gathered into one point">
+  <defs>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#0b6e7d" stroke-width="2.4" opacity="0.55"/>
+    </pattern>
+    <pattern id="hatchDense" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#0b6e7d" stroke-width="2.6" opacity="0.95"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="380" fill="#ffffff"/>
+
+  <!-- left: attention — energy spread across the whole half -->
+  <g transform="translate(220,160)">
+    <circle r="120" fill="none" stroke="#0b2436" stroke-width="2.5"/>
+    <path d="M 0,-120 A 120,120 0 0 1 0,120 A 60,60 0 0 1 0,0 A 60,60 0 0 0 0,-120 Z"
+          fill="url(#hatch)" stroke="#0b2436" stroke-width="2.5"/>
+    <circle cx="0" cy="60" r="17" fill="#ffffff" stroke="#0b2436" stroke-width="2.5"/>
+    <circle cx="0" cy="-60" r="17" fill="none" stroke="#0b2436" stroke-width="2.5"/>
+  </g>
+  <text x="220" y="322" fill="#0b6e7d" font-size="21" text-anchor="middle" font-style="italic">attention</text>
+  <text x="220" y="348" fill="#3c5567" font-size="15" text-anchor="middle">spread to all sides &#183; 有守无攻</text>
+
+  <!-- right: intention — the same energy gathered into one point -->
+  <g transform="translate(660,160)">
+    <circle r="120" fill="none" stroke="#0b2436" stroke-width="2.5"/>
+    <path d="M 0,-120 A 120,120 0 0 1 0,120 A 60,60 0 0 1 0,0 A 60,60 0 0 0 0,-120 Z"
+          fill="none" stroke="#0b2436" stroke-width="2.5"/>
+    <g stroke="#0b6e7d" stroke-width="2" opacity="0.7">
+      <path d="M 0,-104 L 0,-82"/>
+      <path d="M -31,-60 L -22,-60"/>
+      <path d="M 31,-60 L 22,-60"/>
+      <path d="M 0,-16 L 0,-38"/>
+    </g>
+    <circle cx="0" cy="-60" r="19" fill="url(#hatchDense)" stroke="#0b2436" stroke-width="2.5"/>
+    <circle cx="0" cy="60" r="17" fill="#ffffff" stroke="#0b2436" stroke-width="2.5"/>
+  </g>
+  <text x="660" y="322" fill="#0b6e7d" font-size="21" text-anchor="middle" font-style="italic">intention</text>
+  <text x="660" y="348" fill="#3c5567" font-size="15" text-anchor="middle">gathered to one point &#183; 有攻无守</text>
+
+  <!-- they are the same energy -->
+  <path d="M 362,160 L 518,160" stroke="#3c5567" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M 362,160 l 10,-5 M 362,160 l 10,5 M 518,160 l -10,-5 M 518,160 l -10,5"
+        stroke="#3c5567" stroke-width="2" fill="none"/>
+</svg>

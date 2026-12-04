@@ -298,7 +298,7 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--ink-soft);
   text-align: center;
 }
-.plate-figure { max-width: 420px; }
+.plate-figure { max-width: 420px; margin-left: auto; margin-right: auto; }
 
 /* Vertical photo gallery */
 .photo-page { max-width: 720px; }

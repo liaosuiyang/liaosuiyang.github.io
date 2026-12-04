@@ -465,6 +465,11 @@ footer {
   border-radius: 8px;
   border: 1px solid var(--border);
 }
+/* tall images that would otherwise dominate the column */
+.post-figure-third img {
+  width: 33.33%;
+  margin: 0 auto;
+}
 
 /* Hover table of contents (Notion-style) */
 .toc-zone {
